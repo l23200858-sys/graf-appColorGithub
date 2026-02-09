@@ -1,0 +1,81 @@
+/* Fondo general */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Card principal */
+.card {
+    border: none;
+    border-radius: 20px;
+    background: #ffffff;
+}
+
+/* Título */
+h3 {
+    font-weight: 700;
+    color: #333;
+}
+
+/* Caja de color */
+.color-box {
+    width: 240px;
+    height: 240px;
+    border-radius: 18px;
+    border: 4px solid #f1f1f1;
+    box-shadow: inset 0 0 0 6px #fff;
+    transition: background-color 0.3s ease;
+}
+
+/* Texto RGB */
+#rgbText {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* HEX */
+#hexText {
+    font-size: 1rem;
+    padding: 0.6em 1em;
+    border-radius: 12px;
+    letter-spacing: 1px;
+}
+
+/* Labels */
+label {
+    color: #555;
+}
+
+/* Inputs numéricos */
+input[type="number"] {
+    border-radius: 12px;
+}
+
+/* Color picker */
+input[type="color"] {
+    width: 80px;
+    height: 45px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Sliders personalizados */
+input[type="range"] {
+    height: 8px;
+    border-radius: 10px;
+}
+
+/* Sliders por color */
+#rojo::-webkit-slider-thumb {
+    background: #e74c3c;
+}
+
+#verde::-webkit-slider-thumb {
+    background: #2ecc71;
+}
+
+#azul::-webkit-slider-thumb {
+    background: #3498db;
+}
